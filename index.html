@@ -1,0 +1,104 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Happy Birthday, Arruu Babyy ♡</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="floating">♡　✧　🎀　✧　♡</div>
+
+<section id="home" class="page active">
+  <div class="card">
+    <div class="emoji">🎀</div>
+    <p class="eyebrow">A LITTLE WORLD MADE JUST FOR YOU</p>
+    <h1>Happy Birthday,<br>Arruu Babyy!</h1>
+    <p>Today is all about you, Arman.<br>I made you a tiny surprise, with lots of love.</p>
+    <p>27 December ♡</p>
+    <button onclick="showPage('letter')">OPEN YOUR FIRST GIFT ♡</button>
+  </div>
+</section>
+
+<section id="letter" class="page">
+  <div class="card">
+    <div class="emoji">💌</div>
+    <p class="eyebrow">GIFT 01 · A LETTER FOR YOU</p>
+    <h2>To my Arruu Babyy</h2>
+    <div class="letter">
+I feel so lucky that you were born, even before our paths crossed. If you hadn't been here, I would never have known this kind of love.
+
+Being with you has taught me so much — about love, maturity, patience and understanding. You helped me learn that true love is not just about happy moments; it is also about listening, growing and choosing to understand each other.
+
+I hope that no matter what life brings, we never become strangers. I want to keep cheering for you, standing beside you and believing in you. Even when the world feels difficult, I hope you always remember that I am wishing the very best for you.
+
+May Allah bless you with happiness, good health, success and peace in everything you do. May this new year of your life bring you closer to every dream in your heart.
+
+Happy birthday, my favourite person. I hope today reminds you how special you are.
+    </div>
+    <h3>From your wifeyy ♡</h3>
+    <button class="secondary" onclick="showPage('home')">← BACK</button>
+    <button onclick="showPage('stars')">NEXT GIFT →</button>
+  </div>
+</section>
+
+<section id="stars" class="page">
+  <div class="card">
+    <p class="eyebrow">GIFT 02 · LITTLE REASONS</p>
+    <h2>50 Little Stars For You ✨</h2>
+    <p>Tap every star to reveal a reason.</p>
+    <div id="reason">Choose a star to reveal your surprise ♡</div>
+    <div id="starGrid"></div>
+    <button class="secondary" onclick="showPage('letter')">← BACK</button>
+    <button onclick="showPage('awards')">NEXT GIFT →</button>
+  </div>
+</section>
+
+<section id="awards" class="page">
+  <div class="card">
+    <p class="eyebrow">GIFT 03 · THE OFFICIAL AWARDS</p>
+    <div class="trophy">🏆</div>
+    <h2>BEST HUSBAND<br>IN THE WHOLE WIDEEE WORLD</h2>
+    <p>This award goes to...</p>
+    <h1>MY ARRUU BABYYY!</h1>
+    <div class="miniAwards">
+      <div>🥇 Best smile-stealer</div>
+      <div>💗 Professional heart-thief</div>
+      <div>🌟 My favourite human</div>
+      <div>👑 King of my little world</div>
+    </div>
+    <button class="secondary" onclick="showPage('stars')">← BACK</button>
+    <button onclick="showPage('final')">ONE LAST GIFT →</button>
+  </div>
+</section>
+
+<section id="final" class="page finalPage">
+  <div class="card">
+    <p class="eyebrow">THE LAST GIFT OF YOUR BIRTHDAY...</p>
+    <h2>But not the last of all the years we're yet to share ♡</h2>
+    <div id="door">
+      <div class="ribbon">🎀</div>
+      <div>OUR LITTLE FUTURE</div>
+    </div>
+    <button id="doorButton" onclick="openDoor()">OPEN YOUR LAST GIFT ♡</button>
+    <div id="family" class="hidden">
+      <div class="familyEmoji">👨‍👩‍👧‍👦</div>
+      <h2>A little dream of someday</h2>
+      <p>Two parents, two little learners, a home full of laughter, silly moments, patience and love.</p>
+      <div class="bubble">"Look what I learned!"</div>
+      <div class="bubble">"Come play with us!"</div>
+      <div class="bubble">"One more story!"</div>
+      <h2>Happy Birthday, Arman!</h2>
+      <p>May all your beautiful dreams find their way to you.</p>
+      <h3>Your wifeyyy ♡</h3>
+    </div>
+    <button class="secondary" onclick="showPage('awards')">← BACK</button>
+    <button onclick="showPage('home')">START AGAIN ↺</button>
+  </div>
+</section>
+
+<script src="script.js"></script>
+</body>
+</html>
