@@ -1,0 +1,196 @@
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: #111;
+  color: #fff;
+  font-family: Georgia, serif;
+  text-align: center;
+}
+
+.top, .bottom {
+  padding: 17px;
+  color: #f5b8d0;
+  border-bottom: 1px solid #44313b;
+  font-size: 13px;
+  letter-spacing: 2px;
+}
+
+.bottom {
+  border-top: 1px solid #44313b;
+  border-bottom: none;
+}
+
+.page {
+  display: none;
+  min-height: 78vh;
+  padding: 35px 18px;
+  max-width: 800px;
+  margin: auto;
+}
+
+.page.active {
+  display: block;
+  animation: appear .5s ease;
+}
+
+@keyframes appear {
+  from { opacity: 0; transform: translateY(12px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+h1 {
+  line-height: 1.4;
+  font-size: 29px;
+}
+
+h1 span, .pink, .signature {
+  color: #f4a9c7;
+}
+
+h2 { color: #f5c7d9; }
+h3 { color: #f4a9c7; letter-spacing: 5px; }
+p { line-height: 1.7; }
+
+.big { font-size: 85px; }
+.trophy { font-size: 100px; margin: 20px; }
+.decor { font-size: 30px; margin: 25px; }
+
+.signature {
+  font-style: italic;
+  margin: 25px;
+}
+
+button {
+  background: #f4a9c7;
+  color: #25151e;
+  border: 1px solid #f9d4e3;
+  border-radius: 25px;
+  padding: 13px 19px;
+  margin: 9px 5px;
+  font-size: 15px;
+  font-family: Georgia, serif;
+  cursor: pointer;
+}
+
+button:active { transform: scale(.96); }
+
+.letter {
+  background: #fff0f5;
+  color: #38232d;
+  border-radius: 15px;
+  padding: 25px;
+  line-height: 2;
+  text-align: left;
+  white-space: pre-line;
+  margin: 25px auto;
+}
+
+#starGrid {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 10px;
+  max-width: 430px;
+  margin: 25px auto;
+}
+
+.star {
+  background: #29202a;
+  color: #ffe4a9;
+  border: 1px solid #f4a9c7;
+  border-radius: 12px;
+  font-size: 25px;
+  padding: 12px 3px;
+  margin: 0;
+}
+
+.star.opened {
+  opacity: .35;
+  background: #44313b;
+}
+
+#starMessage {
+  color: #f6bed3;
+  min-height: 65px;
+  padding: 15px;
+  font-size: 19px;
+}
+
+.awardList {
+  border: 1px solid #f4a9c7;
+  background: #211a20;
+  border-radius: 18px;
+  padding: 15px;
+  margin: 25px auto;
+  max-width: 480px;
+}
+
+#door {
+  width: 190px;
+  height: 260px;
+  margin: 30px auto;
+  background: linear-gradient(120deg, #8b526c, #512d48);
+  border: 8px solid #f4c3d7;
+  border-radius: 8px 8px 0 0;
+  display: grid;
+  place-items: center;
+  box-shadow: 0 0 25px #ffc8df66;
+}
+
+.doorText {
+  font-size: 28px;
+  line-height: 2;
+}
+
+.hidden { display: none !important; }
+
+#future {
+  animation: appear .8s ease;
+}
+
+.family {
+  background: linear-gradient(#f9d8e5, #ffeacb);
+  color: #513344;
+  border-radius: 25px;
+  padding: 22px 10px;
+  margin: 25px auto;
+}
+
+.parents { font-size: 75px; }
+
+.kids {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 10px;
+}
+
+.kids div {
+  background: white;
+  color: #513344;
+  border-radius: 15px;
+  padding: 12px;
+  width: 160px;
+}
+
+.books { font-size: 30px; margin: 15px; }
+
+#final {
+  background: linear-gradient(#25182a, #603c58, #a65c7e);
+  border-radius: 20px;
+}
+
+#fireworks {
+  font-size: 35px;
+  margin: 20px;
+}
+
+@media(max-width: 450px) {
+  h1 { font-size: 24px; }
+  #starGrid { gap: 6px; }
+  .star { font-size: 20px; padding: 10px 2px; }
+  .letter { padding: 18px; }
+}
